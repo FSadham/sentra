@@ -1,0 +1,5 @@
+
+3- add spaner in edit form camera model 
+4- add spener on add cameramodel
+5- swite alert for delete camera button
+6- add function for increase and decrease icon in dashboard & input search
